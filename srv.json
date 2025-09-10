@@ -1,0 +1,9 @@
+{
+  "server": "Active",
+  "data": [
+    {
+      "command": ".forceclose 62123",
+      "status": "pending"
+    }
+  ]
+}
